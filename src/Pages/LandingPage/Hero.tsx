@@ -74,7 +74,7 @@ const HeroSection: React.FC = () => {
               
               <div className="w-full h-full overflow-hidden bg-sec border border-border relative z-10">
                 <img 
-                  src="https://pbs.twimg.com/profile_images/1992798731519873024/0MhHQNQz_400x400.jpg" 
+                  src="https://res.cloudinary.com/dytlpvw1o/image/upload/v1796988771/0e020d60b9f07f2c3455f67f5ceaafcc_tplv-tiktokx-cropcenter_1080_1080_wltuvt.jpg" 
                   alt="Boniface Ifebuche" 
                   className="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700 scale-100 group-hover:scale-110"
                 />
